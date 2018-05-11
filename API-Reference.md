@@ -70,6 +70,21 @@ bid                 double              Bid price
 ask                 double              Ask price
 ```
 
+All Price Ticker
+----------------
+
+```
+GET /rest/v1/all_ticker
+```
+
+- Parameters: None
+
+- Response:
+
+Each key of the response JSON object is a contract symbol, and the
+corresponding value is that contract's ticker in the same format as
+the ``` GET /rest/v1/ticker ``` endpoint.
+
 Depth
 -----
 
