@@ -6,3 +6,7 @@ Welcome to the COINRED-API wiki!
 * [API Reference](https://github.com/Coinred/API/wiki/API-Reference)
 * [Error Code](https://github.com/Coinred/API/wiki/Error-Code)
 
+> to get general info of all trading contract in COINRED exchange, please look into API Reference
+* Currency List
+* Contract List
+* All Price Ticker
